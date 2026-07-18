@@ -6,4 +6,9 @@ import { Component } from '@angular/core';
   templateUrl: './footer.html',
   styleUrl: './footer.css',
 })
-export class Footer {}
+export class Footer {
+  date = new Date().getFullYear();
+  constructor() {}
+
+  ngOnInit(): void {}
+}
